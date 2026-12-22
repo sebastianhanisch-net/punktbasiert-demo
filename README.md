@@ -4,8 +4,6 @@ Wer den Zustand nicht sieht, müsste mit seiner Vermutung darüber planen. Das i
 
 **[→ Demo live ausprobieren](https://sebastianhanisch-punktbasiert-demo.streamlit.app/)** · [GitHub](https://github.com/sebastianhanisch-net/punktbasiert-demo)
 
-*Die Live-Adresse gilt erst nach dem Deploy der App; bis dahin führt sie ins Leere.*
-
 Teil der Reihe „Teilbeobachtbare Entscheidungen“: [Reicht die letzte Meldung?](https://github.com/sebastianhanisch-net/verdeckter-zustand-demo), [Wie sicher muss man sein?](https://github.com/sebastianhanisch-net/belief-demo), [Was ist ein Belief wert?](https://github.com/sebastianhanisch-net/belief-wertfunktion-demo), [Wie weit zurück?](https://github.com/sebastianhanisch-net/gedaechtnis-fenster-demo), [Lernen, ohne alles zu sehen](https://github.com/sebastianhanisch-net/pomdp-lernen-demo) und [Welches Verfahren wann?](https://github.com/sebastianhanisch-net/pomdp-verfahrenswahl-demo).
 
 ## Was man sieht
